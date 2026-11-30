@@ -48,3 +48,7 @@ con Java2D, pero llevada a fractales: el triángulo pasó a ser el de Sierpinski
 ## Autor
 
 Michael Lata ([@Whiteherobot](https://github.com/Whiteherobot)). Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
